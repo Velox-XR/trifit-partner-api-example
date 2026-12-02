@@ -54,9 +54,13 @@ upload and try-on tools require separate OAuth authorization and user consent;
 they are not part of a documentation check. Connecting MCP or installing a skill
 does not grant Partner API credentials, generation allowance or deployment access.
 
-The [published OpenAI Developer plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458)
-is a separate installation route. Its existing reviewed connection is managed
-separately; a new direct MCP setup or this README update does not migrate it.
+The [published Velox TriFit 1.2.4 plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f)
+is the unified OpenAI listing for public API guidance and separately consented
+account/guest try-on. Publication and public listing availability were verified
+on 1 December 2026; Codex Plugin Management discovery remains unresolved.
+The separate [legacy Developer plugin 1.1.6](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458)
+remains published on its documentation-only connection. This README update does not migrate it;
+installing the unified listing does not replace that existing connection either.
 
 ## Start here
 
@@ -74,6 +78,7 @@ separately; a new direct MCP setup or this README update does not migrate it.
 | Use Codex or GitHub Copilot to build a web/mobile integration | [MCP setup and mobile starter prompt](docs/CODING_AGENTS.md) · [Portable integration skill](skills/velox-partner-api/SKILL.md) |
 | Use Gemini CLI or Google Antigravity for API guidance | [Native Google client setup](https://github.com/Velox-XR/trifit-partner-api-example/blob/main/docs/GOOGLE_AGENTS.md) — documentation tools only |
 | Verify the agent connection, then build safely offline | [Four-call MCP check](docs/CODING_AGENTS.md#read-only-connection-check) · [Agent-to-backend tutorial](docs/CODING_AGENTS.md#from-agent-guidance-to-an-offline-virtual-try-on-integration) |
+| Open the published unified OpenAI plugin | [Velox TriFit 1.2.4](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f) — public API guidance and OAuth account/guest previews; availability and consent depend on the client |
 | Install the published OpenAI Developer plugin | [Velox TriFit Developer](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458) — read-only API guidance |
 | Connect the current MCP server | [Velox TriFit MCP](https://studio.v3lox.com/partner/trifit/mcp) — protocol endpoint; [documentation-only client setup](docs/CODING_AGENTS.md) · [account/guest connection reference](https://github.com/Velox-XR/trifit-partner-api-example/blob/main/docs/TRIFIT_PLUGIN.md#connect-the-hosted-virtual-try-on-mcp-server) |
 | Find the current MCP server in the official registry | [Velox TriFit registry listing](https://registry.modelcontextprotocol.io/?q=velox-trifit) · [Publication record](docs/MCP_REGISTRY.md) |
@@ -120,6 +125,13 @@ rankings**. They are separate from the matched Amara/Mateo examples above.
 Brand names within the boards do not imply endorsement.
 
 ## Install the Codex plugin
+
+[Velox TriFit 1.2.4](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f)
+is published separately from the legacy Developer listing below. Use the public
+listing to inspect its current availability. On 2 December 2026, Codex Plugin
+Management still returned an empty branded search and `plugin_not_found` for
+both exact listing IDs. Public listing availability is not proof of Codex
+catalog discovery; direct MCP setup remains documented in [the coding-agent guide](docs/CODING_AGENTS.md).
 
 The [Velox TriFit Developer OpenAI listing](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458)
 is published as **Velox TriFit API Docs 1.1.6** (verified 28 October 2026).
