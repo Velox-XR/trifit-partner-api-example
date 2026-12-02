@@ -6,8 +6,12 @@ account or limited guest session.
 
 ## Release status
 
-**The unified MCP endpoint is deployed in Production. The source package is
-Velox TriFit v1.2.3; authenticated client acceptance is still incomplete.**
+**Velox TriFit 1.2.4 is published in OpenAI's public plugin directory**
+([open the unified listing](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f));
+publication and public listing availability were verified on 1 December 2026.
+The unified MCP endpoint is deployed in Production. This repository's separately
+versioned source package remains v1.2.3. Cross-client authenticated acceptance
+and native search coverage remain incomplete.
 Use `https://studio.v3lox.com/partner/trifit/mcp` with Streamable HTTP.
 Public developer documentation needs no TriFit login or Partner API key.
 Account and guest tools use the client's normal OAuth connection and user consent.
@@ -19,7 +23,9 @@ The evidence below covers different surfaces; one does not establish the others.
 | Unified Production server | Deployed on 28 October 2026. The 1 November anonymous check listed 18 tools: five public guidance tools and 13 OAuth-protected account/guest tools. All five public tools responded; an unauthenticated account read was denied without returning account data. |
 | Authenticated client journeys | Account/guest sign-in, selected uploads, try-on generation, result display and quota/history behavior have not completed end-to-end acceptance across supported clients. Public-tool success is not evidence that these journeys passed. |
 | Repository package | `velox-trifit` v1.2.3 targets the unified endpoint. Installing or updating source does not update a different installed package, a manually registered connection, or OpenAI's published listing. |
-| Published OpenAI listing | As checked on 2 November 2026, [Velox TriFit API Docs 1.1.6](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458) remains on `https://studio.v3lox.com/partner/docs/mcp`, with four public documentation tools and no authentication. Its migration to the unified URL and OAuth has not been completed. Keep existing connections until a supported replacement is approved. |
+| Published unified OpenAI listing | [Velox TriFit 1.2.4](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f) was verified Published/Configured on 1 December 2026 after a clean scan. It uses the canonical `/partner/trifit/mcp` connection. This is a separate listing, not a migration of 1.1.6. |
+| Codex Plugin Management discovery | On 2 December 2026, branded search returned no entry and exact-ID lookups returned `plugin_not_found` for both listings. Cause unresolved; publication does not guarantee catalog retrieval or an agent recommendation. |
+| Legacy OpenAI listing | As checked on 1 December 2026, [Velox TriFit API Docs 1.1.6](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458) remains on `https://studio.v3lox.com/partner/docs/mcp`, with four public documentation tools and no authentication. Its migration to the unified URL and OAuth has not been completed. Keep existing connections until a supported replacement is approved. |
 
 For documentation-only coding tasks, use the restricted configurations in
 [CODING_AGENTS.md](CODING_AGENTS.md). A Partner API key is for your separately
@@ -311,8 +317,9 @@ an allowance is not proof of zero provider or storage cost. This guide does not
 authorize test accounts, uploads, generation or spending.
 
 Any implementation change still needs its normal Development acceptance and
-protected Production promotion. For the existing OpenAI listing, a supported
-URL/auth migration procedure, saved settings and tool-scan verification, required
-review and approval must precede publication. Until then, 1.1.6 remains the
-documentation-only connection. Source publication, installation, directory
+protected Production promotion. The unified 1.2.4 OpenAI listing is already
+published separately; no migration
+of the legacy listing is implied. Future package or server changes still need
+the applicable scan, review and publication process. Version 1.1.6 remains the
+unchanged documentation-only connection. Source publication, installation, directory
 approval and independent search recommendations are separate outcomes.
