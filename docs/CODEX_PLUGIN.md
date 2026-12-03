@@ -49,7 +49,12 @@ Example prompts after installation:
 
 The OpenAI listing shows **Velox TriFit API Docs 1.1.6** under the existing listing
 identity. Its reviewed MCP binding remains `https://studio.v3lox.com/partner/docs/mcp`
-with four public documentation tools; migration to the unified endpoint is pending.
+with four public documentation tools. The separate
+[unified Velox TriFit 1.2.4 listing](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f)
+was verified published on 1 December 2026; this did not migrate or replace 1.1.6.
+See the [unified plugin guide](https://github.com/Velox-XR/trifit-partner-api-example/blob/main/docs/TRIFIT_PLUGIN.md) for that connection. Its publication
+does not establish Codex catalog availability; the dated catalog limitation is
+recorded in [coding-agent setup](CODING_AGENTS.md#codex).
 This is the read-only Developer plugin, not the separate account/guest try-on
 package. These documentation changes do not upload a replacement package, change
 its registered MCP URL or reopen its review. Build source ZIPs with
