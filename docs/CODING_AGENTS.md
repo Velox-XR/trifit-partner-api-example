@@ -67,12 +67,27 @@ commercial terms require separate approval; no numeric free quota is promised.
 
 ### ChatGPT / OpenAI plugin directory
 
-Open the published [Velox TriFit Developer plugin](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458)
-and use its Install option. Availability can depend on the client, account and
-workspace policy. The published Developer package is distinct from the optional
-account/guest try-on package; installing it does not grant Partner API access.
+Choose the published connection for your task:
+
+- [Velox TriFit 1.2.4](https://chatgpt.com/plugins/plugin_asdk_app_6af2e297d88481919590f415017eb63f)
+  is the unified listing for public API guidance and separately consented OAuth
+  account/guest try-on. See the [connection and tool reference](https://github.com/Velox-XR/trifit-partner-api-example/blob/main/docs/TRIFIT_PLUGIN.md).
+- [Velox TriFit Developer 1.1.6](https://chatgpt.com/plugins/plugin_asdk_app_6acded3353148191b15d782c1cc1f458)
+  remains the legacy documentation-only listing with four public tools.
+
+Use the chosen listing's Install option where available. Availability depends on
+client, account and workspace policy. Neither installation grants Partner API
+access or migrates the other connection. The unified listing was verified
+published on 1 December 2026; that does not establish Codex catalog availability.
 
 ### Codex
+
+The OpenAI catalog and direct MCP configuration are separate discovery routes.
+On 2 December 2026, the retained Codex branded catalog search returned no plugins,
+and resolving either published listing ID returned `plugin_not_found`. This is a
+bounded catalog observation, not evidence that the MCP endpoint failed. The
+configuration below provides an explicit connection route; it does not repair
+catalog search or prove an unconfigured agent will recommend TriFit.
 
 Merge [this TOML entry](../examples/mcp/codex.toml) into your Codex
 configuration (`~/.codex/config.toml`, or `.codex/config.toml` in a trusted
